@@ -1,95 +1,106 @@
 {
-  "fetched_at": "2026-12-04 08:17:42 GMT+8",
+  "fetched_at": "2026-12-07 08:17:38 GMT+8",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
   "note": "ForexFactory unofficial feed; waktu feed = UTC, dikonversi ke WITA.",
   "events": [
     {
-      "title": "ISM Manufacturing PMI",
-      "country": "USD",
-      "impact": "Medium",
-      "event_time_utc": "2026-12-01T15:00:00Z",
-      "event_time_wita": "2026-12-01 23:00 WITA",
-      "forecast": "55.0",
-      "forecast_num": 55.0,
-      "previous": "55.5",
-      "previous_num": 55.5
-    },
-    {
-      "title": "JOLTS Job Openings",
-      "country": "USD",
-      "impact": "Medium",
-      "event_time_utc": "2026-12-01T15:00:00Z",
-      "event_time_wita": "2026-12-01 23:00 WITA",
-      "forecast": "7.44M",
-      "forecast_num": 7.44,
-      "previous": "7.52M",
-      "previous_num": 7.52
-    },
-    {
-      "title": "ISM Services PMI",
-      "country": "USD",
-      "impact": "Medium",
-      "event_time_utc": "2026-12-03T15:00:00Z",
-      "event_time_wita": "2026-12-03 23:00 WITA",
-      "forecast": "54.6",
-      "forecast_num": 54.6,
-      "previous": "54.5",
-      "previous_num": 54.5
-    },
-    {
-      "title": "Average Hourly Earnings m/m",
+      "title": "Federal Funds Rate",
       "country": "USD",
       "impact": "High",
-      "event_time_utc": "2026-12-04T13:30:00Z",
-      "event_time_wita": "2026-12-04 21:30 WITA",
-      "forecast": "0.3%",
-      "forecast_num": 0.3,
+      "event_time_utc": "2026-12-09T19:00:00Z",
+      "event_time_wita": "2026-12-10 03:00 WITA",
+      "forecast": "4.25%",
+      "forecast_num": 4.25,
+      "previous": "4.00%",
+      "previous_num": 4.0
+    },
+    {
+      "title": "FOMC Economic Projections",
+      "country": "USD",
+      "impact": "High",
+      "event_time_utc": "2026-12-09T19:00:00Z",
+      "event_time_wita": "2026-12-10 03:00 WITA",
+      "forecast": null,
+      "forecast_num": null,
+      "previous": null,
+      "previous_num": null
+    },
+    {
+      "title": "FOMC Statement",
+      "country": "USD",
+      "impact": "High",
+      "event_time_utc": "2026-12-09T19:00:00Z",
+      "event_time_wita": "2026-12-10 03:00 WITA",
+      "forecast": null,
+      "forecast_num": null,
+      "previous": null,
+      "previous_num": null
+    },
+    {
+      "title": "FOMC Press Conference",
+      "country": "USD",
+      "impact": "High",
+      "event_time_utc": "2026-12-09T19:30:00Z",
+      "event_time_wita": "2026-12-10 03:30 WITA",
+      "forecast": null,
+      "forecast_num": null,
+      "previous": null,
+      "previous_num": null
+    },
+    {
+      "title": "Core CPI m/m",
+      "country": "USD",
+      "impact": "High",
+      "event_time_utc": "2026-12-10T13:30:00Z",
+      "event_time_wita": "2026-12-10 21:30 WITA",
+      "forecast": "0.2%",
+      "forecast_num": 0.2,
+      "previous": "0.3%",
+      "previous_num": 0.3
+    },
+    {
+      "title": "Core CPI y/y",
+      "country": "USD",
+      "impact": "High",
+      "event_time_utc": "2026-12-10T13:30:00Z",
+      "event_time_wita": "2026-12-10 21:30 WITA",
+      "forecast": "2.9%",
+      "forecast_num": 2.9,
+      "previous": "2.6%",
+      "previous_num": 2.6
+    },
+    {
+      "title": "CPI m/m",
+      "country": "USD",
+      "impact": "High",
+      "event_time_utc": "2026-12-10T13:30:00Z",
+      "event_time_wita": "2026-12-10 21:30 WITA",
+      "forecast": "-0.1%",
+      "forecast_num": -0.1,
       "previous": "0.4%",
       "previous_num": 0.4
     },
     {
-      "title": "Non-Farm Employment Change",
+      "title": "CPI y/y",
       "country": "USD",
       "impact": "High",
-      "event_time_utc": "2026-12-04T13:30:00Z",
-      "event_time_wita": "2026-12-04 21:30 WITA",
-      "forecast": "92K",
-      "forecast_num": 92.0,
-      "previous": "165K",
-      "previous_num": 165.0
+      "event_time_utc": "2026-12-10T13:30:00Z",
+      "event_time_wita": "2026-12-10 21:30 WITA",
+      "forecast": "3.7%",
+      "forecast_num": 3.7,
+      "previous": "3.7%",
+      "previous_num": 3.7
     },
     {
-      "title": "Unemployment Rate",
-      "country": "USD",
-      "impact": "High",
-      "event_time_utc": "2026-12-04T13:30:00Z",
-      "event_time_wita": "2026-12-04 21:30 WITA",
-      "forecast": "4.1%",
-      "forecast_num": 4.1,
-      "previous": "4.1%",
-      "previous_num": 4.1
-    },
-    {
-      "title": "Prelim UoM Consumer Sentiment",
+      "title": "FOMC Member Waller Speaks",
       "country": "USD",
       "impact": "Medium",
-      "event_time_utc": "2026-12-04T15:00:00Z",
-      "event_time_wita": "2026-12-04 23:00 WITA",
-      "forecast": "53.4",
-      "forecast_num": 53.4,
-      "previous": "51.0",
-      "previous_num": 51.0
-    },
-    {
-      "title": "Prelim UoM Inflation Expectations",
-      "country": "USD",
-      "impact": "Medium",
-      "event_time_utc": "2026-12-04T15:00:00Z",
-      "event_time_wita": "2026-12-04 23:00 WITA",
+      "event_time_utc": "2026-12-11T19:00:00Z",
+      "event_time_wita": "2026-12-12 03:00 WITA",
       "forecast": null,
       "forecast_num": null,
-      "previous": "4.3%",
-      "previous_num": 4.3
+      "previous": null,
+      "previous_num": null
     }
   ]
 }
