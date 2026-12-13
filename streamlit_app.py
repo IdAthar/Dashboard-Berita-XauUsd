@@ -2290,8 +2290,16 @@ def dialog_mingguan():
     else:
         st.info("Belum ada rilis minggu ini yang tercatat actual-nya di DB.")
     st.markdown("---")
-    if week_ahead:
+    # Guard basi: tabel WSJ hanya tampil bila minggunya belum lewat.
+    # week_ahead.json ditulis manual; tanpa guard ini tabel lama terus
+    # tampil berlabel "Minggu Depan" (kasus 9-13 Nov masih tampil 13 Des).
+    if week_ahead and (week_ahead.get("week_end") or "") >= today_wita.isoformat():
         st.markdown(wsj_table_markdown(week_ahead, actuals), unsafe_allow_html=True)
+    elif week_ahead:
+        st.info("Tabel WSJ minggu depan belum diperbarui — week_ahead.json "
+                f"terakhir untuk minggu {week_ahead.get('week_start')} s/d "
+                f"{week_ahead.get('week_end')}, sudah lewat; tidak ditampilkan "
+                "sebagai minggu depan.")
     else:
         st.info("Tabel WSJ minggu depan belum tersedia — file week_ahead.json "
                 "belum ada.")
